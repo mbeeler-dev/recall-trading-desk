@@ -1,0 +1,13 @@
+accounts.json
+accounts_old_*.json
+learned.json
+memory.bin
+live.html
+live-data.js
+map.js
+*.tmp
+.running/
+__pycache__/
+*.pyc
+.DS_Store
+backup-*/
